@@ -1,0 +1,9 @@
+title: Bias & AI
+description: One-minute videos on how cognitive biases shape the way we work with AI.
+url: https://kgrd.github.io
+baseurl: /bias_in_ai
+markdown: kramdown
+kramdown:
+  input: GFM
+exclude:
+  - "**/script.md"

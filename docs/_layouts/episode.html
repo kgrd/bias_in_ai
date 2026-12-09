@@ -1,0 +1,21 @@
+---
+layout: default
+---
+<span class="kicker">Episode {{ page.episode }}</span>
+<h1>{{ page.title }}</h1>
+<p class="lede">{{ page.description }}</p>
+
+<div class="player">
+  <video controls playsinline preload="metadata" poster="{{ page.url | relative_url }}poster.jpg">
+    <source src="{{ page.url | relative_url }}video.mp4" type="video/mp4">
+    Your browser can't play this video. <a href="{{ page.url | relative_url }}video.mp4">Download the MP4</a>.
+  </video>
+</div>
+<p class="player-note">{{ page.duration }} · captions are burned in · <a href="{{ page.url | relative_url }}video.mp4" download>download MP4</a></p>
+
+{{ content }}
+
+<div class="episode-nav">
+  <span>{% if page.prev_url %}<a href="{{ page.prev_url | relative_url }}">← {{ page.prev_title }}</a>{% endif %}</span>
+  <span>{% if page.next_url %}<a href="{{ page.next_url | relative_url }}">{{ page.next_title }} →</a>{% else %}<a href="{{ '/' | relative_url }}#episodes">All episodes</a>{% endif %}</span>
+</div>
