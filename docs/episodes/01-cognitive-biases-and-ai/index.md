@@ -79,4 +79,4 @@ A short check before you trust an AI answer:
 
 Episode 2 looks at automation bias up close: what happens when we stop checking the work and start approving it.
 
-<small>The video's script is in [script.md](https://github.com/kgrd/bias_in_ai/blob/main/docs/episodes/01-cognitive-biases-and-ai/script.md). Maya and her pricing plan are illustrative; the figures on screen are not real data.</small>
+<small>The video's script is in [script.md](https://github.com/kgrd/bias_meets_ai/blob/main/docs/episodes/01-cognitive-biases-and-ai/script.md). Maya and her pricing plan are illustrative; the figures on screen are not real data.</small>
