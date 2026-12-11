@@ -10,9 +10,11 @@ next_title: "Episode 2: Automation bias"
 
 Ask an AI assistant whether your plan is solid and it will often say yes. The answer comes back quickly, it reads well, and it agrees with you. This episode looks at where that yes comes from.
 
-## What a cognitive bias is
+> New to cognitive biases? Episode 0 covers the basics without any AI: who described them, what they are, and three everyday examples (anchoring, availability and confirmation bias).
 
-A cognitive bias is a mental shortcut that pushes judgment in a predictable direction. Amos Tversky and Daniel Kahneman described the idea in 1974: people rely on a few rules of thumb to make judgments under uncertainty, and those rules usually work but sometimes lead to "severe and systematic errors" [1]. The errors are systematic, which means you can predict which way they lean. That makes them worth learning, because a predictable error is one you can design around.
+## A short recap
+
+A cognitive bias is a mental shortcut that pushes judgment in a predictable direction. Amos Tversky and Daniel Kahneman described the idea in 1974: people rely on a few rules of thumb to make judgments under uncertainty, and those rules usually work but sometimes lead to "severe and systematic errors" [1]. Because the errors lean one way, you can design around them. This episode looks at what happens when those shortcuts meet an AI assistant.
 
 ## Why this matters more once AI is involved
 
