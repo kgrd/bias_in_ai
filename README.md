@@ -1,4 +1,4 @@
-# Bias & AI
+# Bias meets AI
 
 One-minute videos on how cognitive biases shape the way we work with AI, with a longer write-up for each episode.
 

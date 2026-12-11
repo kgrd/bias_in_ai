@@ -4,7 +4,7 @@ description: One-minute videos on how cognitive biases shape the way we work wit
 og_image: /assets/og-ep01.jpg
 ---
 <span class="kicker">Video series</span>
-<h1>Bias &amp; AI</h1>
+<h1>Bias meets AI</h1>
 <p class="lede">One-minute videos on how cognitive biases shape the way we work with AI, each with a longer write-up, sources and a prompt you can copy.</p>
 
 Working well with AI depends less on which tool you pick and more on how you ask and how you check what comes back. The thinking errors we make every day come along when we start using an assistant, and fast, confident answers can make them worse. Each episode takes one of those errors, follows Maya through a single example, and ends with a fix you can try the same day.
